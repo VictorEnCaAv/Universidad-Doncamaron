@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#f5f5f5"
+    tools:context=".Consultaplatillo">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#2196F3"
+        app:title="Lista de Platillos"
+        app:titleTextColor="#FFFFFF"
+        app:navigationIcon="?attr/homeAsUpIndicator" />
+
+    <Button
+        android:id="@+id/btnAgregarPlatillo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="+ Agregar Platillo"
+        android:backgroundTint="#7c3aed"
+        android:textColor="@android:color/white"
+        android:textStyle="bold"
+        android:layout_margin="16dp"
+        android:padding="12dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="8dp">
+
+            <TableLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#1976D2">
+
+                <TableRow>
+                    <TextView android:text="ID" android:textColor="#FFF" android:padding="10dp" android:gravity="center" android:textStyle="bold" android:layout_weight="1" />
+                    <TextView android:text="Nombre" android:textColor="#FFF" android:padding="10dp" android:gravity="center" android:textStyle="bold" android:layout_weight="2" />
+                    <TextView android:text="PRECIO" android:textColor="#FFF" android:padding="10dp" android:gravity="center" android:textStyle="bold" android:layout_weight="2.5" />
+                    <TextView android:text="DESCRIPCION" android:textColor="#FFF" android:padding="10dp" android:gravity="center" android:textStyle="bold" android:layout_weight="1.5" />
+                    <TextView android:text="Acciones" android:textColor="#FFF" android:padding="10dp" android:gravity="center" android:textStyle="bold" android:layout_weight="1" />
+                </TableRow>
+            </TableLayout>
+
+            <TableLayout
+                android:id="@+id/tablePlatillos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#FFFFFF" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background_color">#F8FAFC</color>
+    <color name="primary_color">#2563EB</color>
+    <color name="primary_text">#1E293B</color>
+    <color name="secondary_text">#64748B</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="success">#10B981</color>
+    <color name="warning">#F59E0B</color>
+    <color name="info">#3B82F6</color>
+    <color name="dark">#1E293B</color>
+    <color name="border_color">#E2E8F0</color>
+    <color name="pos_color">#16A34A</color>
+    <color name="ordenes_color">#2563EB</color>
+    <color name="platillos_color">#EA580C</color>
+    <color name="empleados_color">#9333EA</color>
+</resources>
